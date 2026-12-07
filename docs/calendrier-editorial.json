@@ -168,7 +168,7 @@
       "Précautions",
       "Tarifs et forfaits"
     ],
-    "status": "à écrire"
+    "status": "publié"
   },
   {
     "date": "2026-12-10",
@@ -222,6 +222,149 @@
       "Le déroulé",
       "Après le soin",
       "Infos pratiques"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "kinesiologue-chambery-premiere-seance",
+    "title": "Consulter une kinésiologue à Chambéry : bien choisir et préparer sa première séance",
+    "keyword": "kinésiologue Chambéry",
+    "intention": "locale / transactionnelle",
+    "service": "/kinesiologie",
+    "scene": "racines",
+    "angle": "Guide pratique pour quelqu’un de Chambéry qui cherche une kinésiologue : les questions à poser (formation, cadre, durée, tarif), comment formuler sa demande, quoi prévoir le jour J (tenue, temps après la séance), venir à Bassens (5 min de Chambéry, stationnement). Ne pas refaire le déroulé détaillé : renvoyer vers l’article « c’est quoi ».",
+    "plan": [
+      "Ce que l’on cherche vraiment en tapant « kinésiologue Chambéry »",
+      "Les bonnes questions à poser avant de réserver",
+      "Formuler sa demande",
+      "Le jour de la séance : ce qu’il faut prévoir",
+      "Venir à Bassens depuis Chambéry"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2026-12-24",
+    "slug": "memoires-transgenerationnelles-deux-seances",
+    "title": "Libération des mémoires transgénérationnelles : comment se déroulent les deux séances ?",
+    "keyword": "séance mémoires transgénérationnelles",
+    "intention": "informationnelle / transactionnelle",
+    "service": "/memoires-transgenerationnelles",
+    "scene": "racines",
+    "angle": "Le concret de la prestation (1 séance de kinésiologie + 1 soin énergétique, 140 €) : ce que l’on prépare (prénoms, histoire familiale connue, sans obligation de tout savoir), ce qui se passe dans chaque séance, ce que l’on emporte. Psychogénéalogie présentée comme grille de lecture ; renvoyer vers l’article sur les loyautés pour la notion.",
+    "plan": [
+      "Pourquoi deux séances",
+      "Avant de venir : que faut-il savoir de sa famille ?",
+      "La séance de kinésiologie",
+      "Le soin énergétique",
+      "Après : laisser le temps faire",
+      "Modalités et tarif"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "soin-a-la-carte-deux-soins",
+    "title": "Le soin à la carte : composer sa séance avec deux soins",
+    "keyword": "soin à la carte Chambéry",
+    "intention": "transactionnelle",
+    "service": "/soins-energetiques",
+    "scene": "feuilles",
+    "angle": "Présenter la formule « 2 soins au choix, 110 € » : pour qui, quelles associations ont du sens (visage + ventre, kinésiologie + soin énergétique…), comment choisir, comment réserver. Ne rien promettre sur les effets combinés ; rester sur l’expérience et le confort.",
+    "plan": [
+      "Une formule pour ceux qui hésitent",
+      "Quelques associations possibles",
+      "Comment choisir ses deux soins",
+      "Durée, tarif et réservation"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "kinesiologie-changement-habitudes-nouvelle-annee",
+    "title": "Bonnes résolutions : la kinésiologie pour accompagner un changement",
+    "keyword": "kinésiologie changement",
+    "intention": "informationnelle",
+    "service": "/kinesiologie",
+    "scene": "arbre",
+    "angle": "Angle saisonnier (nouvelle année) : pourquoi on abandonne souvent ses résolutions, comment la kinésiologie aide à clarifier un objectif et à repérer ce qui freine ; outils mentionnés sur le site (Brain Gym, visualisation, modes oculaires). Pas de promesse de réussite ; aucune addiction nommée comme indication.",
+    "plan": [
+      "Pourquoi les résolutions s’essoufflent",
+      "Clarifier ce que l’on veut vraiment",
+      "Ce qui freine : écouter le corps",
+      "Brain Gym et visualisation au service de l’objectif",
+      "Avancer à son rythme"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2027-01-04",
+    "slug": "venir-au-cabinet-avec-son-animal",
+    "title": "Kinésiologie animale près de Chambéry : préparer la venue de votre animal au cabinet",
+    "keyword": "kinésiologie animale Chambéry",
+    "intention": "locale / pratique",
+    "service": "/kinesiologie-animale",
+    "scene": "branches",
+    "angle": "Purement pratique et différent de l’article sur le déroulé : trajet et transport (caisse, laisse), choisir Bassens ou Myans, ce qu’il faut apporter (carnet, informations sur ses habitudes), le rôle et l’état d’esprit du propriétaire, après la séance à la maison. En complément d’un suivi vétérinaire.",
+    "plan": [
+      "Bassens ou Myans : choisir le cabinet",
+      "Le trajet, une étape à part entière",
+      "Ce qu’il est utile d’apporter",
+      "Votre rôle pendant la séance",
+      "Le retour à la maison"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2027-01-07",
+    "slug": "drainage-lymphatique-ou-massage-relaxant",
+    "title": "Drainage lymphatique ou massage relaxant : quelle différence ?",
+    "keyword": "drainage lymphatique ou massage",
+    "intention": "informationnelle / comparative",
+    "service": "/drainage-lymphatique",
+    "scene": "eau",
+    "angle": "Comparer les deux pour aider à choisir : intention, pression, rythme, sens du geste, sensations, précautions propres au drainage. Ne pas redécrire en détail les séances ventre et jambes (liens vers les deux articles). Aucune promesse minceur.",
+    "plan": [
+      "Deux gestes, deux intentions",
+      "La pression et le rythme",
+      "Ce que l’on ressent",
+      "Les précautions propres au drainage",
+      "Comment choisir"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2027-01-11",
+    "slug": "kinesiologue-myans-cabinet",
+    "title": "Kinésiologue à Myans : un cabinet au calme, entre Chambéry et Montmélian",
+    "keyword": "kinésiologue Myans",
+    "intention": "locale",
+    "service": "/kinesiologie",
+    "scene": "feuilles",
+    "angle": "Présenter le cabinet de Myans (17 impasse du Gardeny, au pied des vignes, stationnement gratuit) pour les habitants de la Combe de Savoie et du sud de Chambéry : soins proposés sur place, accès, horaires du site, réserver. Rester factuel, ne rien inventer sur les lieux.",
+    "plan": [
+      "Pourquoi un second cabinet à Myans",
+      "Ce que je propose sur place",
+      "Accès et stationnement",
+      "Horaires et réservation"
+    ],
+    "status": "à écrire"
+  },
+  {
+    "date": "2027-01-14",
+    "slug": "psychogenealogie-et-kinesiologie",
+    "title": "Psychogénéalogie et kinésiologie : deux regards sur l’histoire familiale",
+    "keyword": "psychogénéalogie kinésiologie",
+    "intention": "informationnelle",
+    "service": "/memoires-transgenerationnelles",
+    "scene": "racines",
+    "angle": "Expliquer ce qu’est la psychogénéalogie (grille de lecture, pas une science établie), en quoi l’approche d’Alexandra diffère (passer par le corps et le test musculaire plutôt que par l’arbre seul), et les limites : renvoyer vers un psychologue quand c’est pertinent. Aucune étude citée.",
+    "plan": [
+      "La psychogénéalogie en quelques mots",
+      "Une grille de lecture, pas une vérité",
+      "Ce que la kinésiologie apporte : passer par le corps",
+      "Les limites et le relais vers d’autres professionnels",
+      "Pour aller plus loin"
     ],
     "status": "à écrire"
   }
